@@ -9,3 +9,11 @@
 	<natures>
 	</natures>
 </projectDescription>
+shop-application/
+├── ShopApplication/      # Spring Boot backend
+│   ├── src/main/java/    # Java source files
+│   └── src/main/resources
+├── shop-frontend/        # React frontend
+│   ├── src/              # React components
+│   └── public/
+└── README.md             # Project documentation
